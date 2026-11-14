@@ -100,23 +100,23 @@ export const site = {
 
   // This week's events. Order doesn't matter; they're sorted by date/time.
   upcoming: [
-    { title: 'Clinic', date: '2026-10-31', time: '10:00 AM' },
-    { title: 'Practice', date: '2026-11-04', time: '5:30 PM' },
-    { title: 'Game', date: '2026-11-07', time: '9:15 AM' },
+    { title: 'Game', date: '2026-11-14', time: '11:45 AM' },
+    { title: 'Practice', date: '2026-11-18', time: '5:30 PM' },
+    { title: 'Game', date: '2026-11-21', time: '2:15 PM' },
   ] as ScheduleItem[],
 
   // This week's at-home focus. Set to null to hide the section.
   homework: {
-    principle: 'Rebounding',
-    why: 'Every rebound is a stop on defense or an extra chance to score.',
-    completeBy: 'Game 1, Nov 7th',
+    principle: 'Defense',
+    why: 'Keep your opponent from scoring by staying between them and the basket.',
+    completeBy: 'Game 3, Nov 21st',
     drill: {
-      url: 'https://www.youtube.com/watch?v=gQNmBiAvJHI',
-      caption: 'Practice good rebounding technique at home'
+      url: 'https://www.youtube.com/watch?v=4A6KqSJX8Ek&list=PL5S4tERP_oojT1EmU5WhFkuqQn1TYrf0E&index=10',
+      caption: 'Practice good defensive positioning at home'
     },
     watchAPro: {
-      url: 'https://www.youtube.com/watch?v=YR3VwPdXUyk',
-      caption: 'See how a pro gets position and grabs a rebound'
+      url: 'https://www.youtube.com/watch?v=1VT6lkoYaek',
+      caption: 'See how a pro maintains good defensive positioning'
     },
   } as Homework | null,
 
