@@ -100,23 +100,22 @@ export const site = {
 
   // This week's events. Order doesn't matter; they're sorted by date/time.
   upcoming: [
-    { title: 'Game', date: '2026-11-14', time: '11:45 AM' },
-    { title: 'Practice', date: '2026-11-18', time: '5:30 PM' },
-    { title: 'Game', date: '2026-11-21', time: '2:15 PM' },
+    { title: 'Practice', date: '2026-12-02', time: '5:30 PM' },
+    { title: 'Game', date: '2026-12-05', time: '5:45 PM' },
   ] as ScheduleItem[],
 
   // This week's at-home focus. Set to null to hide the section.
   homework: {
-    principle: 'Defense',
-    why: 'Keep your opponent from scoring by staying between them and the basket.',
-    completeBy: 'Game 3, Nov 21st',
+    principle: 'Dribbling',
+    why: 'If you can dribble well, you can get open and create scoring opportunities for yourself and your teammates.',
+    completeBy: 'Game 4, Dec 5th',
     drill: {
-      url: 'https://www.youtube.com/watch?v=4A6KqSJX8Ek&list=PL5S4tERP_oojT1EmU5WhFkuqQn1TYrf0E&index=10',
-      caption: 'Practice good defensive positioning at home'
+      url: 'https://www.youtube.com/watch?v=BnvGa0I8bMc',
+      caption: 'Practice good dribbling techniques at home'
     },
     watchAPro: {
-      url: 'https://www.youtube.com/watch?v=1VT6lkoYaek',
-      caption: 'See how a pro maintains good defensive positioning'
+      url: 'https://www.youtube.com/watch?v=a9MfQKnvEkk',
+      caption: 'See how a pro helps his team by dribbling'
     },
   } as Homework | null,
 
